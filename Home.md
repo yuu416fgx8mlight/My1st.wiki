@@ -3,4 +3,5 @@
 
 GitHub GitShell などの機能をテストしています
 
-![test picture](https://github.com/yuu416fgx8mlight/My1st/wiki/images/test.png)
+画像表示テスト
+![test picture](https://github.com/yuu416fgx8mlight/My1st/blob/master/images/1323099.png)
