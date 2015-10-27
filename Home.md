@@ -3,4 +3,4 @@
 
 GitHub GitShell などの機能をテストしています
 
-https://github.com/yuu416fgx8mlight/My1st/blob/master/images/1323099.png
+![画像の説明](wiki/images/1323099.png)
